@@ -14,7 +14,7 @@ def save_task():
 
 
 def add_task():
-    user_input=input("hey! Enter task you want to add ")
+    user_input=input("hey Enter task you want to add ")
     priority_input=input("Enter its priority? High/Medium/Low")
     dueDate_input=input("Enter due date of task")
     dict={"title":user_input, "status":"Not started","priority":priority_input,"Due Date":dueDate_input}
