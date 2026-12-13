@@ -76,8 +76,7 @@ def filter_status():
             
     if(found==False):
         print("Status didn't match")
-
-
+print("Welcome")
 
 while True:
     print("1. Add Task")
